@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-27T19:24:15.583149+00:00",
-  "latest_common_date": "2026-11-27",
+  "generated_at_utc": "2026-12-04T18:50:11.369895+00:00",
+  "latest_common_date": "2026-12-04",
   "adjustment": {
     "etfs": "Tencent qfq daily data; Yahoo adjusted data is used only when Tencent is unavailable",
     "benchmark": "Price index; no adjustment required"
@@ -9,9 +9,9 @@
   "sources": [
     {
       "symbol": "510300",
-      "rows": 2889,
+      "rows": 2894,
       "first_date": "2015-01-05",
-      "last_date": "2026-11-27",
+      "last_date": "2026-12-04",
       "duplicate_dates": 0,
       "missing_ohlc": 0,
       "nonpositive_ohlc": 0,
@@ -19,17 +19,17 @@
       "monotonic_dates": true,
       "source_counts": {
         "Yahoo Finance chart API (adjusted)": 2804,
-        "Tencent Finance qfq daily API": 84,
+        "Tencent Finance qfq daily API": 89,
         "Yahoo adjusted close + Sina OHLC repair": 1
       },
       "status": "pass",
-      "sha256": "ba8fde42601f5bc0d81c257304218964232ae1cd291be5c2c526a47d7b88b422"
+      "sha256": "7f1ff942e3ad33211719d34ccc3053c755bd886509652143458ea8ed9ee8609b"
     },
     {
       "symbol": "510500",
-      "rows": 2889,
+      "rows": 2894,
       "first_date": "2015-01-05",
-      "last_date": "2026-11-27",
+      "last_date": "2026-12-04",
       "duplicate_dates": 0,
       "missing_ohlc": 0,
       "nonpositive_ohlc": 0,
@@ -37,17 +37,17 @@
       "monotonic_dates": true,
       "source_counts": {
         "Yahoo Finance chart API (adjusted)": 2804,
-        "Tencent Finance qfq daily API": 84,
+        "Tencent Finance qfq daily API": 89,
         "Yahoo adjusted close + Sina OHLC repair": 1
       },
       "status": "pass",
-      "sha256": "3470d649aa70c272fc77542690679525d37564cdc5bb8727adde7446e6dc2a59"
+      "sha256": "9c617e6caacc8fe0731362d7462980cea59a947ddeb76ef24169ff9b35a1533b"
     },
     {
       "symbol": "159915",
-      "rows": 2889,
+      "rows": 2894,
       "first_date": "2015-01-05",
-      "last_date": "2026-11-27",
+      "last_date": "2026-12-04",
       "duplicate_dates": 0,
       "missing_ohlc": 0,
       "nonpositive_ohlc": 0,
@@ -55,17 +55,17 @@
       "monotonic_dates": true,
       "source_counts": {
         "Yahoo Finance chart API (adjusted)": 2804,
-        "Tencent Finance qfq daily API": 84,
+        "Tencent Finance qfq daily API": 89,
         "Yahoo adjusted close + Sina OHLC repair": 1
       },
       "status": "pass",
-      "sha256": "842375a86ad24e43160c5aad91d5431046f64dc29612d1c94dc836b1a0b109a5"
+      "sha256": "ad3bf762b74107c2c6f2fc2959fe521338a7e16306806c4b8d5440765742d0b7"
     },
     {
       "symbol": "000300",
-      "rows": 2892,
+      "rows": 2897,
       "first_date": "2015-01-05",
-      "last_date": "2026-11-27",
+      "last_date": "2026-12-04",
       "duplicate_dates": 0,
       "missing_ohlc": 0,
       "nonpositive_ohlc": 0,
@@ -73,10 +73,10 @@
       "monotonic_dates": true,
       "source_counts": {
         "Sina via AKShare (unadjusted index); Eastmoney unavailable: ProxyError": 2808,
-        "Tencent Finance daily index API (unadjusted)": 84
+        "Tencent Finance daily index API (unadjusted)": 89
       },
       "status": "pass",
-      "sha256": "1386fcaffc57533a3e49f625da3effa7f5ad2f5a15e88a7fc9c2e234edc95dfb"
+      "sha256": "a05f4f6ae2a38c0142ba0e519d56e2bbba8dd79bb8423aad04dca51f2ed1df44"
     }
   ]
 }
