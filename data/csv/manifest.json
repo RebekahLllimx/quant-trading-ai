@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-11",
   "instruments": {
     "600519": {
       "file": "600519_kweichow_moutai_a_share_daily.csv",
@@ -8,12 +8,12 @@
       "market": "A-share",
       "currency": "CNY",
       "volume_unit": "100-share lots",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 269,
-      "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "ec854820dc617f981902abd1d035ffa7ca37f443674564f1b442dc6ebe8951d7"
+      "adjustment": "qfq",
+      "source": "Tencent Finance qfq daily API",
+      "records": 321,
+      "start": "2025-08-15",
+      "end": "2026-12-11",
+      "sha256": "90551cb3c351b39e631fc14c6ec1844a9e2001e30e99d6a1c1d499535d290a8e"
     },
     "601318": {
       "file": "601318_ping_an_a_share_daily.csv",
@@ -21,12 +21,12 @@
       "market": "A-share",
       "currency": "CNY",
       "volume_unit": "100-share lots",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 269,
-      "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "25d7c691d52aa26ca93924f7cb6cde74e5f8abbb4ba2c93025e049c909ed01ac"
+      "adjustment": "qfq",
+      "source": "Tencent Finance qfq daily API",
+      "records": 321,
+      "start": "2025-08-15",
+      "end": "2026-12-11",
+      "sha256": "435a9044ee9bf688cb235d49fe673cad21271b0f8fd1e0c4f44d2a74fbc5568d"
     },
     "300750": {
       "file": "300750_catl_a_share_daily.csv",
@@ -34,12 +34,12 @@
       "market": "A-share",
       "currency": "CNY",
       "volume_unit": "100-share lots",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 269,
-      "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "b0040190ccc8083d3031d0861f2cc3879328582bace822c56df531d58e5109c4"
+      "adjustment": "qfq",
+      "source": "Tencent Finance qfq daily API",
+      "records": 321,
+      "start": "2025-08-15",
+      "end": "2026-12-11",
+      "sha256": "538775fd66dfa35e6c87d971d61d85b205634ebc6b023a21be9fe01dd4119c8b"
     },
     "002594": {
       "file": "002594_byd_a_share_daily.csv",
@@ -47,12 +47,12 @@
       "market": "A-share",
       "currency": "CNY",
       "volume_unit": "100-share lots",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 269,
-      "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "fe1072075c29b63941122bff01393ecbd2bef3b3f06d05cc250d0a0bf4a23a12"
+      "adjustment": "qfq",
+      "source": "Tencent Finance qfq daily API",
+      "records": 321,
+      "start": "2025-08-15",
+      "end": "2026-12-11",
+      "sha256": "27ec2223df26c80506b1e7d67e4dc613dead291da87804b41c6f9dca79829985"
     },
     "000001": {
       "file": "000001_ping_an_bank_a_share_daily.csv",
@@ -60,12 +60,12 @@
       "market": "A-share",
       "currency": "CNY",
       "volume_unit": "100-share lots",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 269,
-      "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "102b9919cec280b5f954a149f2b20af5847cf89b0d662af7a7edcffcb14852b6"
+      "adjustment": "qfq",
+      "source": "Tencent Finance qfq daily API",
+      "records": 321,
+      "start": "2025-08-15",
+      "end": "2026-12-11",
+      "sha256": "26036744afee97185da8baa914441db9d948729779a9b0a705f564847b6eb288"
     },
     "00700": {
       "file": "00700_tencent_h_share_daily.csv",
@@ -73,12 +73,12 @@
       "market": "Hong Kong equities",
       "currency": "HKD",
       "volume_unit": "shares",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 272,
+      "adjustment": "qfq",
+      "source": "Eastmoney via AKShare (qfq)",
+      "records": 289,
       "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "330d61ac4ac11a791948807af9ae513e4d1f5dc1e74503f6451e1889b6d4fee2"
+      "end": "2026-12-11",
+      "sha256": "dc237c26548b9e4a94cc1c2ba8b9001fbe0df0ebb2e065f548e8a414247183fb"
     },
     "09988": {
       "file": "09988_alibaba_h_share_daily.csv",
@@ -86,12 +86,12 @@
       "market": "Hong Kong equities",
       "currency": "HKD",
       "volume_unit": "shares",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 272,
+      "adjustment": "qfq",
+      "source": "Eastmoney via AKShare (qfq)",
+      "records": 289,
       "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "ad48fdd332f28a733e36e5d846af038734a0bb898aa2ec428c8f9743b3357cdd"
+      "end": "2026-12-11",
+      "sha256": "8084381f2fbe44be790430873afc802629c5487807c2cd5d1f4253ffa99ab2ee"
     },
     "03690": {
       "file": "03690_meituan_h_share_daily.csv",
@@ -99,12 +99,12 @@
       "market": "Hong Kong equities",
       "currency": "HKD",
       "volume_unit": "shares",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 272,
+      "adjustment": "qfq",
+      "source": "Eastmoney via AKShare (qfq)",
+      "records": 289,
       "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "5d0d1e65c1ef58f03d95ce24e409272f0d6262f464e89a2202144cb526bcd459"
+      "end": "2026-12-11",
+      "sha256": "915093809838a93921012d47f4c4f2e564fbc1d91bcffb5a0f8bd246bc855007"
     },
     "00388": {
       "file": "00388_hkex_h_share_daily.csv",
@@ -112,12 +112,12 @@
       "market": "Hong Kong equities",
       "currency": "HKD",
       "volume_unit": "shares",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 272,
+      "adjustment": "qfq",
+      "source": "Eastmoney via AKShare (qfq)",
+      "records": 289,
       "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "be499c6242cb30c1d79fbd77259772f380f73062692d7da8a859f5c13a6bb5d4"
+      "end": "2026-12-11",
+      "sha256": "9c5f25aaa8e4a64e14e15cd58e82d1031ff92f0d991e390ca988acfdd0dc32f7"
     },
     "00941": {
       "file": "00941_china_mobile_h_share_daily.csv",
@@ -125,12 +125,12 @@
       "market": "Hong Kong equities",
       "currency": "HKD",
       "volume_unit": "shares",
-      "adjustment": "not recorded",
-      "source": "Legacy snapshot; provider not recorded",
-      "records": 272,
+      "adjustment": "qfq",
+      "source": "Eastmoney via AKShare (qfq)",
+      "records": 289,
       "start": "2025-10-13",
-      "end": "2026-11-18",
-      "sha256": "c1468d80bccc981c27dfd065dbffe3e723a1079b3df081cf9dbf32e89fbb012b"
+      "end": "2026-12-11",
+      "sha256": "ae38445417097bf91b969aeb4e1ed737debe19b91f74a73b7ed16c00836361ab"
     }
   }
 }
